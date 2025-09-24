@@ -14,9 +14,12 @@ app.use(express.json())
 app.use(cors())
 app.use(cookieParser());
 
-
+const allowedorigins=[
+	"https://myapex.onrender.com",
+	"https:localhost:5174",
+]
 app.use(cors({
-	Origin:"https:localhost:5174",
+	Origin:allowedorigins
 	credentials:true
 }))
 Db()
